@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Teju Beauty Care - Premium beauty and wellness services with festive offers">
+    <meta name="theme-color" content="#d63384">
+    <title>Teju Beauty Care - Exclusive Beauty Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>✨ TEJU BEAUTY CARE ✨</h1>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="#" class="nav-link" onclick="showPage('home'); return false;">Home</a></li>
+                    <li><a href="#" class="nav-link" onclick="showPage('about'); return false;">About</a></li>
+                    <li><a href="#" class="nav-link" onclick="showPage('contact'); return false;">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <section id="home" class="page active">
+        <div class="home-hero">
+            <div class="hero-overlay">
+                <h2 class="hero-title">Welcome to Teju Beauty Care</h2>
+                <p class="hero-subtitle">Exclusive Beauty Services Just for You</p>
+            </div>
+        </div>
+
+        <div class="services-showcase">
+            <h2 class="section-title">Our Premium Services</h2>
+            
+            <div class="services-grid">
+                <!-- Hair Spa -->
+                <div class="service-card">
+                    <div class="service-image hair-spa">
+                        <img src="https://images.unsplash.com/photo-1607736894169-fea4a6b84d97?w=500&h=300&fit=crop" alt="Hair Spa Treatment">
+                    </div>
+                    <h3>Hair Spa</h3>
+                    <p>Luxurious hair treatment for shine and health</p>
+                </div>
+
+                <!-- Makeup -->
+                <div class="service-card">
+                    <div class="service-image makeup">
+                        <img src="https://images.unsplash.com/photo-1487412947960-61221ac326f8?w=500&h=300&fit=crop" alt="Professional Makeup">
+                    </div>
+                    <h3>Professional Makeup</h3>
+                    <p>Expert makeup for every occasion</p>
+                </div>
+
+                <!-- Facial -->
+                <div class="service-card">
+                    <div class="service-image facial">
+                        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500&h=300&fit=crop" alt="Facial Treatment">
+                    </div>
+                    <h3>Facial & Skincare</h3>
+                    <p>Rejuvenating facial treatments</p>
+                </div>
+
+                <!-- Manicure -->
+                <div class="service-card">
+                    <div class="service-image manicure">
+                        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&h=300&fit=crop" alt="Manicure & Pedicure">
+                    </div>
+                    <h3>Manicure & Pedicure</h3>
+                    <p>Beautiful nails with premium care</p>
+                </div>
+
+                <!-- Body Care -->
+                <div class="service-card">
+                    <div class="service-image body-care">
+                        <img src="https://images.unsplash.com/photo-1599473619007-3b41ce5aea1f?w=500&h=300&fit=crop" alt="Body Spa">
+                    </div>
+                    <h3>Full Body Packages</h3>
+                    <p>Complete body pampering experience</p>
+                </div>
+
+                <!-- Threading -->
+                <div class="service-card">
+                    <div class="service-image threading">
+                        <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=500&h=300&fit=crop" alt="Hair Removal Threading">
+                    </div>
+                    <h3>Hair Removal</h3>
+                    <p>Precise threading and waxing services</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="offers-section">
+            <h2 class="section-title">Special Festive Season Offers</h2>
+            <button class="offers-btn" onclick="showPage('offers'); return false;">
+                🎉 VIEW FESTIVE OFFERS 🎉
+            </button>
+            <p class="offer-dates">Valid: December 25th to January 13th</p>
+        </div>
+    </section>
+
+    <!-- Offers Page -->
+    <section id="offers" class="page">
+        <div class="offers-header">
+            <h2>🎄 FESTIVE OFFERS 🎄</h2>
+            <p class="offers-validity">Offer Validity: <span>25th December to 13th January</span></p>
+        </div>
+
+        <div class="offers-container">
+            <!-- Hair Care Offers -->
+            <div class="offers-category">
+                <h3 class="category-header hair-header">💇 Special Hair Care Offers 💇</h3>
+                <div class="offers-list">
+                    <div class="offer-item">
+                        <span class="offer-name">Dandruff Treatment</span>
+                        <span class="offer-price">Just ₹1000 only</span>
+                    </div>
+                    <div class="offer-item">
+                        <span class="offer-name">Hair Spa</span>
+                        <span class="offer-price">₹800</span>
+                    </div>
+                    <div class="offer-item">
+                        <span class="offer-name">Deep Conditioning</span>
+                        <span class="offer-price">₹250</span>
+                    </div>
+                    <div class="offer-item">
+                        <span class="offer-name">Hair Wash</span>
+                        <span class="offer-price">Just ₹100</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hand & Body Care Offers -->
+            <div class="offers-category">
+                <h3 class="category-header body-header">💅 Hand & Body Care Offers 💅</h3>
+                <div class="offers-list">
+                    <div class="offer-item">
+                        <span class="offer-name">Pedicure</span>
+                        <span class="offer-price">₹400</span>
+                    </div>
+                    <div class="offer-item">
+                        <span class="offer-name">Manicure</span>
+                        <span class="offer-price">₹300</span>
+                    </div>
+                    <div class="offer-item">
+                        <span class="offer-name">Hands Pack</span>
+                        <span class="offer-price">₹250</span>
+                    </div>
+                    <div class="offer-item">
+                        <span class="offer-name">Legs Pack</span>
+                        <span class="offer-price">₹300</span>
+                    </div>
+                    <div class="offer-item highlight">
+                        <span class="offer-name">Full Body Pack</span>
+                        <span class="offer-price">Just ₹900 only!</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Facial & Skin Care Offers -->
+            <div class="offers-category">
+                <h3 class="category-header facial-header">✨ Facial & Skin Care Offers ✨</h3>
+                <div class="offers-list">
+                    <div class="offer-item">
+                        <span class="offer-name">Clean Up</span>
+                        <span class="offer-price">₹250</span>
+                    </div>
+                    <div class="offer-item">
+                        <span class="offer-name">Fruit Facial</span>
+                        <span class="offer-price">₹450</span>
+                    </div>
+                    <div class="offer-item">
+                        <span class="offer-name">Wine Facial</span>
+                        <span class="offer-price">₹650</span>
+                    </div>
+                    <div class="offer-item">
+                        <span class="offer-name">Hydra Facial</span>
+                        <span class="offer-price">₹1200</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="festive-message">
+            <p>✨ Celebrate this festive season with beauty, care, and confidence at Teju Beauty Care! ✨</p>
+        </div>
+    </section>
+
+    <!-- About Page -->
+    <section id="about" class="page">
+        <div class="about-container">
+            <h2 class="page-title">About Teju Beauty Care</h2>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Welcome to Our Beauty Sanctuary</h3>
+                    <p>
+                        At Teju Beauty Care, we believe that beauty is more than just appearance—it's about feeling confident, 
+                        refreshed, and rejuvenated. For years, we've been dedicated to providing premium beauty and wellness 
+                        services to our valued clients.
+                    </p>
+                    
+                    <h3>Our Mission</h3>
+                    <p>
+                        We are committed to delivering exceptional beauty services using the finest products and techniques. 
+                        Our highly trained professionals take pride in creating a relaxing, welcoming atmosphere where every 
+                        client feels pampered and valued.
+                    </p>
+
+                    <h3>Our Services Include</h3>
+                    <ul class="services-list">
+                        <li>💇 Professional Hair Care & Treatments</li>
+                        <li>💄 Expert Makeup & Styling</li>
+                        <li>✨ Facial & Skincare Treatments</li>
+                        <li>💅 Manicure & Pedicure Services</li>
+                        <li>🛀 Full Body Spa & Relaxation</li>
+                        <li>🧵 Hair Removal & Threading</li>
+                    </ul>
+
+                    <h3>Why Choose Us?</h3>
+                    <ul class="benefits-list">
+                        <li>✓ Experienced and certified beauty professionals</li>
+                        <li>✓ Premium quality products</li>
+                        <li>✓ Hygienic and modern facilities</li>
+                        <li>✓ Customized treatments for all skin types</li>
+                        <li>✓ Affordable pricing with seasonal offers</li>
+                        <li>✓ Warm and welcoming atmosphere</li>
+                    </ul>
+                </div>
+
+                <div class="about-info">
+                    <div class="info-card">
+                        <h3>📍 Visit Us</h3>
+                        <p class="address">
+                            RCFC+HWJ, MDR170<br>
+                            Unguturu<br>
+                            Andhra Pradesh, India
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>⏰ Working Hours</h3>
+                        <p>
+                            Monday - Saturday<br>
+                            9:00 AM - 7:00 PM<br>
+                            <br>
+                            Sunday<br>
+                            10:00 AM - 5:00 PM
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>📞 Contact Us</h3>
+                        <p>
+                            📱 +91 9666682564<br>
+                            WhatsApp: +91 9666682564<br>
+                            <br>
+                            <small>Available for bookings & inquiries</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Page -->
+    <section id="contact" class="page">
+        <div class="contact-container">
+            <h2 class="page-title">Contact Us</h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-block">
+                        <h3>📍 Location</h3>
+                        <p>RCFC+HWJ, MDR170<br>Unguturu<br>Andhra Pradesh, India</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>📞 Phone</h3>
+                        <p><a href="tel:+919666682564">+91 9666682564</a></p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>💬 WhatsApp</h3>
+                        <p><a href="https://wa.me/919666682564" target="_blank">Chat on WhatsApp</a></p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>⏰ Hours</h3>
+                        <p>Mon - Sat: 9:00 AM - 7:00 PM<br>Sun: 10:00 AM - 5:00 PM</p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Teju Beauty Care. All rights reserved. | Bringing Beauty & Confidence to You</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
